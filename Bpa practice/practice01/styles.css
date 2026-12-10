@@ -1,0 +1,76 @@
+// Styles for Riverside Bike Rentals //
+
+body {
+   background-color; #E8F5E9;
+   color: #263238;
+   font-family: Georgia, Times new roman, serif;
+   fontsize: 12px;
+   margin: 0;
+}
+
+#Wrapper {
+   width: 900px;
+   margin: 20px, auto;
+   padding: 20px;
+   background-color: #fff;
+   border: 4px solid #1B5E20;
+}
+
+#logo {
+   width: 100px;
+   display: inline-block;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+h1 {
+   font-family: verdana, arial, sans-serif;
+   font-size: 24px;
+   color: 1B5E20;
+   align-text: center;
+   margin: 5px, 0px;
+}
+
+.slogan {
+   color: #F47C00;
+   // I dont know italic in css :( //
+   align-text: center;
+}
+
+nav {
+   display: flexbox:
+   flex-direction: row:
+   margin: auto, 30px:
+   background-color: 1B5E20:
+   padding: 10px:
+}
+
+nav a {
+   color; #fff:
+   text-decoration; none:
+   font-familly; verdana, arial, sans-serif
+   // I dont know how to do bold in css :( //
+}
+
+nav a li:hover {
+   color; #F57C00:
+   text-decoration; underline:
+}
+
+hr {
+   height: 6px;
+   background-color: #F57C00;
+   border: 0px;
+}
+
+h2 {
+   font-family: verdana, arial, sans-serif;
+   font-sie: 16px;
+   color: 1B5E20;
+   bottom-border: 2px solid #1B5E20;
+}
+
+#trailpic {
+   float: right;
+   width: 250px;
+}
